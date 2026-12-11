@@ -1,0 +1,7 @@
+2026/12/11 09:36:29 Namespace(command='line-count', input_path='count.txt')
+2026/12/11 09:36:32 Namespace(command='line-count', input_path='count.txt')
+2026/12/11 09:36:41 Namespace(command='head', input_path='count.txt', n='5')
+2026/12/11 09:53:13 Namespace(command='replace-string', input_path='hello.txt', old_string='WORLD', new_string='HELLO', ignore_case=True)
+2026/12/11 09:53:22 Namespace(command='replace-string', input_path='hello.txt', old_string='hello', new_string='aiueo', ignore_case=True)
+2026/12/11 09:56:11 Namespace(command='line-count', input_path='count.txt')
+2026/12/11 09:56:18 Namespace(command='head', input_path='count.txt', n='5')
